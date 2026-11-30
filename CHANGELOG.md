@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.0](https://github.com/Aleksandra-korza/frontend-project-386/compare/v0.1.0...v0.2.0) (2026-11-30)
+
+
+### Features
+
+* seed demo meeting types on server start ([#36](https://github.com/Aleksandra-korza/frontend-project-386/issues/36)) ([e6e2d2b](https://github.com/Aleksandra-korza/frontend-project-386/commit/e6e2d2b437b2dff6b657191cf55c889b5cf6127f))
+* seed demo meeting types on server start ([#36](https://github.com/Aleksandra-korza/frontend-project-386/issues/36)) ([e483920](https://github.com/Aleksandra-korza/frontend-project-386/commit/e48392010bfda02be22bb4c323ef38b5fe46ac1a))
+
 ## 0.1.0 (2026-11-21)
 
 
